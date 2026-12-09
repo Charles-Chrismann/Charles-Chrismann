@@ -428,7 +428,7 @@
 <p align="center">
   <img width="256" src="https://r.charles-chrismann.fr/chess/chs-1/board" />
 </p>
-<p align="center">It's Black's turn</p>
+<p align="center">It's White's turn</p>
 <table align="center">
   <tbody>
     <tr>
@@ -457,14 +457,7 @@
       <td align="center">:six:</td>
       <td align="center">‎       </td>
       <td align="center">‎       </td>
-      <td align="center">
-        <details>
-          <summary>♚</summary>
-          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=c6&to=d7">d7</a>
-          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=c6&to=c5">c5</a>
-          <br><a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=c6&to=b6">b6</a>
-        </details>
-      </td>
+      <td align="center">‎       </td>
       <td align="center">♟      </td>
       <td align="center">‎       </td>
       <td align="center">‎       </td>
@@ -475,7 +468,7 @@
       <td align="center">:five:</td>
       <td align="center">‎       </td>
       <td align="center">‎       </td>
-      <td align="center">‎       </td>
+      <td align="center">♚      </td>
       <td align="center">♙      </td>
       <td align="center">♟      </td>
       <td align="center">♟      </td>
@@ -488,9 +481,19 @@
       <td align="center">‎       </td>
       <td align="center">‎       </td>
       <td align="center">‎       </td>
-      <td align="center">♙      </td>
+      <td align="center">
+        <details>
+          <summary>♙</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=e4&to=f5">f5</a>
+        </details>
+      </td>
       <td align="center">‎       </td>
-      <td align="center">♙      </td>
+      <td align="center">
+        <details>
+          <summary>♙</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=g4&to=f5">f5</a>
+        </details>
+      </td>
       <td align="center">‎       </td>
     </tr>
     <tr>
@@ -506,25 +509,91 @@
     </tr>
     <tr>
       <td align="center">:two:</td>
-      <td align="center">♙      </td>
-      <td align="center">♙      </td>
+      <td align="center">
+        <details>
+          <summary>♙</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=a2&to=a3">a3</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=a2&to=a4">a4</a>
+        </details>
+      </td>
+      <td align="center">
+        <details>
+          <summary>♙</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=b2&to=b3">b3</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=b2&to=b4">b4</a>
+        </details>
+      </td>
       <td align="center">‎       </td>
-      <td align="center">♙      </td>
+      <td align="center">
+        <details>
+          <summary>♙</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=d2&to=d3">d3</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=d2&to=d4">d4</a>
+        </details>
+      </td>
       <td align="center">‎       </td>
-      <td align="center">♙      </td>
+      <td align="center">
+        <details>
+          <summary>♙</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f2&to=f3">f3</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f2&to=f4">f4</a>
+        </details>
+      </td>
       <td align="center">‎       </td>
-      <td align="center">♙      </td>
+      <td align="center">
+        <details>
+          <summary>♙</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=h2&to=h3">h3</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=h2&to=h4">h4</a>
+        </details>
+      </td>
     </tr>
     <tr>
       <td align="center">:one:</td>
       <td align="center">♖      </td>
-      <td align="center">♘      </td>
+      <td align="center">
+        <details>
+          <summary>♘</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=b1&to=a3">a3</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=b1&to=c3">c3</a>
+        </details>
+      </td>
       <td align="center">♗      </td>
-      <td align="center">♕      </td>
-      <td align="center">♔      </td>
-      <td align="center">♗      </td>
+      <td align="center">
+        <details>
+          <summary>♕</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=d1&to=c2">c2</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=d1&to=b3">b3</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=d1&to=a4">a4</a>
+          <br><a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=d1&to=e2">e2</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=d1&to=f3">f3</a>
+        </details>
+      </td>
+      <td align="center">
+        <details>
+          <summary>♔</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=e1&to=e2">e2</a>
+        </details>
+      </td>
+      <td align="center">
+        <details>
+          <summary>♗</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f1&to=e2">e2</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f1&to=d3">d3</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f1&to=c4">c4</a>
+          <br><a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f1&to=b5">b5</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f1&to=a6">a6</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f1&to=g2">g2</a>
+          <br><a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=f1&to=h3">h3</a>
+        </details>
+      </td>
       <td align="center">‎       </td>
-      <td align="center">♖      </td>
+      <td align="center">
+        <details>
+          <summary>♖</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=h1&to=g1">g1</a>
+        </details>
+      </td>
     </tr>
   <tr>
     <td align="center"></td>
@@ -590,4 +659,4 @@
 <p align="center">
   <a href="https://github.com/Charles-Chrismann">See ya <3</a>
 </p>
-<p align="right">Generated in 0s on Wed Dec 9 at 3:19</p>
+<p align="right">Generated in 0.039s on Wed Dec 9 at 9:09</p>
