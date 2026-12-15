@@ -329,7 +329,7 @@
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=7&y=9">:black_large_square:</a>
   <span>:two:</span>
   <span>:two:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=10&y=9">:black_large_square:</a>
+  <span>:three:</span>
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=11&y=9">:black_large_square:</a>
   <span>:two:</span>
   <span>:one:</span>
