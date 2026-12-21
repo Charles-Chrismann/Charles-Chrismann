@@ -76,28 +76,6 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center">15354</td>
-      <td align="center">
-        <a href="https://github.com/murapadev" target="_blank">
-          <img src="https://avatars.githubusercontent.com/u/10557163?u=dae61842cdcb0ee30910d6e221c45dcd6b1f9c38&v=4" alt="murapadev" width="40" height="40"/>
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/murapadev" target="_blank">murapadev</a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">15355</td>
-      <td align="center">
-        <a href="https://github.com/KamaliyaVishal" target="_blank">
-          <img src="https://avatars.githubusercontent.com/u/29250887?u=27739b6abde5423cf15b0b74c9d38cc7420f8408&v=4" alt="KamaliyaVishal" width="40" height="40"/>
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/KamaliyaVishal" target="_blank">KamaliyaVishal</a>
-      </td>
-    </tr>
-    <tr>
       <td align="center">15356</td>
       <td align="center">
         <a href="https://github.com/sushant-godbharle" target="_blank">
@@ -110,6 +88,28 @@
     </tr>
     <tr>
       <td align="center">15357</td>
+      <td align="center">
+        <a href="https://github.com/searadacunha" target="_blank">
+          <img src="https://avatars.githubusercontent.com/u/224324153?u=2cd9f7151492375bd53a757fdaa7e0f02741360e&v=4" alt="searadacunha" width="40" height="40"/>
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/searadacunha" target="_blank">searadacunha</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">15358</td>
+      <td align="center">
+        <a href="https://github.com/lovely-soul" target="_blank">
+          <img src="https://avatars.githubusercontent.com/u/291763759?u=83d8536f41ffd4bd86463bfe0f00b8a099715e54&v=4" alt="lovely-soul" width="40" height="40"/>
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/lovely-soul" target="_blank">lovely-soul</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">15359</td>
       <td align="center" colspan="2">Maybe You ? (can take a few minutes to update)</td>
     </tr>
   </tbody>
@@ -654,4 +654,4 @@
 <p align="center">
   <a href="https://github.com/Charles-Chrismann">See ya <3</a>
 </p>
-<p align="right">Generated in 0s on Mon Dec 21 at 15:53</p>
+<p align="right">Generated in 0.001s on Mon Dec 21 at 19:12</p>
