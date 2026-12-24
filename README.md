@@ -76,7 +76,18 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center">15353</td>
+      <td align="center">15351</td>
+      <td align="center">
+        <a href="https://github.com/KamaliyaVishal" target="_blank">
+          <img src="https://avatars.githubusercontent.com/u/29250887?u=27739b6abde5423cf15b0b74c9d38cc7420f8408&v=4" alt="KamaliyaVishal" width="40" height="40"/>
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/KamaliyaVishal" target="_blank">KamaliyaVishal</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">15352</td>
       <td align="center">
         <a href="https://github.com/sushant-godbharle" target="_blank">
           <img src="https://avatars.githubusercontent.com/u/36131907?u=d862394ccca16a50f3b1c375b76c4ed33cff601c&v=4" alt="sushant-godbharle" width="40" height="40"/>
@@ -87,18 +98,7 @@
       </td>
     </tr>
     <tr>
-      <td align="center">15354</td>
-      <td align="center">
-        <a href="https://github.com/searadacunha" target="_blank">
-          <img src="https://avatars.githubusercontent.com/u/224324153?u=2cd9f7151492375bd53a757fdaa7e0f02741360e&v=4" alt="searadacunha" width="40" height="40"/>
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/searadacunha" target="_blank">searadacunha</a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">15355</td>
+      <td align="center">15353</td>
       <td align="center">
         <a href="https://github.com/lovely-soul" target="_blank">
           <img src="https://avatars.githubusercontent.com/u/291763759?u=83d8536f41ffd4bd86463bfe0f00b8a099715e54&v=4" alt="lovely-soul" width="40" height="40"/>
@@ -109,7 +109,7 @@
       </td>
     </tr>
     <tr>
-      <td align="center">15356</td>
+      <td align="center">15354</td>
       <td align="center" colspan="2">Maybe You ? (can take a few minutes to update)</td>
     </tr>
   </tbody>
@@ -148,276 +148,273 @@
 
 </p><h1 align="center" class="heading-element" dir="auto">Flex Zone</h1><h3 align="center">A classic Minesweeper</h3>
 <p align="center">
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=2&y=0">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=3&y=0">:black_large_square:</a>
+  <span>:boom:</span>
   <span>:boom:</span>
   <span>:one:</span>
   <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
   <span>:one:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=4&y=0">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=5&y=0">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=6&y=0">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=7&y=0">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=8&y=0">:black_large_square:</a>
   <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=10&y=0">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=11&y=0">:black_large_square:</a>
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=12&y=0">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=13&y=0">:black_large_square:</a>
-  <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=15&y=0">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=16&y=0">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=0">:black_large_square:</a>
+  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
   <br>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=0&y=1">:black_large_square:</a>
-  <span>:two:</span>
   <span>:white_large_square:</span>
   <span>:one:</span>
   <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=5&y=1">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=6&y=1">:black_large_square:</a>
-  <span>:boom:</span>
-  <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=9&y=1">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=10&y=1">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=11&y=1">:black_large_square:</a>
+  <span>:two:</span>
+  <span>:two:</span>
+  <span>:two:</span>
   <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
   <span>:one:</span>
   <span>:two:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=15&y=1">:black_large_square:</a>
   <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=1">:black_large_square:</a>
+  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
   <br>
-  <span>:boom:</span>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:one:</span>
   <span>:one:</span>
   <span>:white_large_square:</span>
   <span>:one:</span>
   <span>:one:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=5&y=2">:black_large_square:</a>
   <span>:one:</span>
-  <span>:two:</span>
-  <span>:three:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=9&y=2">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=10&y=2">:black_large_square:</a>
-  <span>:boom:</span>
-  <span>:one:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=16&y=2">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=2">:black_large_square:</a>
   <br>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=0&y=3">:black_large_square:</a>
-  <span>:one:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
-  <span>:one:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=5&y=3">:black_large_square:</a>
-  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <span>:one:</span>
-  <span>:boom:</span>
-  <span>:two:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:three:</span>
   <span>:boom:</span>
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=3">:black_large_square:</a>
   <br>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=0&y=4">:black_large_square:</a>
+  <span>:one:</span>
   <span>:one:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:boom:</span>
-  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <span>:two:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=9&y=4">:black_large_square:</a>
-  <span>:two:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:two:</span>
-  <span>:boom:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=16&y=4">:black_large_square:</a>
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=4">:black_large_square:</a>
   <br>
   <span>:boom:</span>
   <span>:two:</span>
-  <span>:one:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:white_large_square:</span>
   <span>:two:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
   <span>:boom:</span>
-  <span>:three:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:one:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=5">:black_large_square:</a>
   <br>
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=0&y=6">:black_large_square:</a>
   <span>:boom:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=2&y=6">:black_large_square:</a>
+  <span>:boom:</span>
   <span>:one:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
+  <span>:one:</span>
   <span>:two:</span>
+  <span>:two:</span>
+  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <br>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:two:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
   <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=10&y=6">:black_large_square:</a>
   <span>:boom:</span>
   <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <br>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:three:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=8&y=8">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=9&y=8">:black_large_square:</a>
+  <span>:two:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <br>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:boom:</span>
+  <span>:boom:</span>
+  <span>:boom:</span>
+  <span>:one:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <br>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:two:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=7&y=10">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=8&y=10">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=9&y=10">:black_large_square:</a>
+  <span>:two:</span>
+  <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
   <span>:one:</span>
   <span>:one:</span>
   <span>:one:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
+  <br>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:boom:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=3&y=11">:black_large_square:</a>
+  <span>:boom:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=5&y=11">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=6&y=11">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=7&y=11">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=8&y=11">:black_large_square:</a>
+  <span>:boom:</span>
+  <span>:one:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
+  <span>:two:</span>
+  <span>:boom:</span>
+  <span>:two:</span>
   <span>:white_large_square:</span>
+  <span>:white_large_square:</span>
+  <br>
+  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:one:</span>
+  <span>:two:</span>
+  <span>:two:</span>
+  <span>:boom:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=6&y=12">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=7&y=12">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=8&y=12">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=9&y=12">:black_large_square:</a>
+  <span>:two:</span>
   <span>:one:</span>
   <span>:one:</span>
   <span>:three:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=11&y=7">:black_large_square:</a>
+  <span>:boom:</span>
   <span>:two:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
+  <span>:one:</span>
+  <span>:one:</span>
   <br>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
   <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
   <span>:one:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=5&y=13">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=6&y=13">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=7&y=13">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=8&y=13">:black_large_square:</a>
   <span>:boom:</span>
-  <span>:one:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <br>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <br>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <br>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=10&y=13">:black_large_square:</a>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=11&y=13">:black_large_square:</a>
   <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=11">:black_large_square:</a>
-  <br>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:two:</span>
-  <span>:boom:</span>
-  <span>:one:</span>
-  <span>:one:</span>
-  <span>:two:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=16&y=12">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=12">:black_large_square:</a>
-  <br>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:white_large_square:</span>
-  <span>:one:</span>
-  <span>:boom:</span>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=12&y=13">:black_large_square:</a>
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=13&y=13">:black_large_square:</a>
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=14&y=13">:black_large_square:</a>
-  <span>:boom:</span>
+  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=15&y=13">:black_large_square:</a>
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=16&y=13">:black_large_square:</a>
-  <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/click?x=17&y=13">:black_large_square:</a>
+  <span>:boom:</span>
 </p>
 <p align="center">You lost don't hesitate to try again</p>
-<p align="center">
-  <img width="256" src="https://r.charles-chrismann.fr/minesweeper/msw-1/gif" />
-</p>
 <h3 align="center">
   <a href="https://r.charles-chrismann.fr/minesweeper/msw-1/new">Reset Game</a>
 </h3>
@@ -433,16 +430,12 @@
   <tbody>
     <tr>
       <td align="center">:eight:</td>
-      <td align="center">
-        <details>
-          <summary>♜</summary>
-          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=a8&to=a7">a7</a>
-        </details>
-      </td>
+      <td align="center">♜      </td>
       <td align="center">
         <details>
           <summary>♞</summary>
           <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=b8&to=c6">c6</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=b8&to=a6">a6</a>
         </details>
       </td>
       <td align="center">♝      </td>
@@ -460,7 +453,13 @@
     </tr>
     <tr>
       <td align="center">:seven:</td>
-      <td align="center">‎       </td>
+      <td align="center">
+        <details>
+          <summary>♟</summary>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=a7&to=a6">a6</a>
+          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=a7&to=a5">a5</a>
+        </details>
+      </td>
       <td align="center">
         <details>
           <summary>♟</summary>
@@ -513,12 +512,7 @@
     </tr>
     <tr>
       <td align="center">:six:</td>
-      <td align="center">
-        <details>
-          <summary>♟</summary>
-          <a href="https://r.charles-chrismann.fr/chess/chs-1/move?from=a6&to=a5">a5</a>
-        </details>
-      </td>
+      <td align="center">‎       </td>
       <td align="center">‎       </td>
       <td align="center">‎       </td>
       <td align="center">‎       </td>
@@ -556,9 +550,9 @@
       <td align="center">‎       </td>
       <td align="center">‎       </td>
       <td align="center">‎       </td>
+      <td align="center">‎       </td>
+      <td align="center">‎       </td>
       <td align="center">♙      </td>
-      <td align="center">‎       </td>
-      <td align="center">‎       </td>
     </tr>
     <tr>
       <td align="center">:two:</td>
@@ -567,9 +561,9 @@
       <td align="center">♙      </td>
       <td align="center">♙      </td>
       <td align="center">♙      </td>
-      <td align="center">♔      </td>
       <td align="center">♙      </td>
       <td align="center">♙      </td>
+      <td align="center">‎       </td>
     </tr>
     <tr>
       <td align="center">:one:</td>
@@ -577,7 +571,7 @@
       <td align="center">♘      </td>
       <td align="center">♗      </td>
       <td align="center">♕      </td>
-      <td align="center">‎       </td>
+      <td align="center">♔      </td>
       <td align="center">♗      </td>
       <td align="center">♘      </td>
       <td align="center">♖      </td>
@@ -646,4 +640,4 @@
 <p align="center">
   <a href="https://github.com/Charles-Chrismann">See ya <3</a>
 </p>
-<p align="right">Generated in 0.008s on Thu Dec 24 at 13:22</p>
+<p align="right">Generated in 0.023s on Thu Dec 24 at 19:21</p>
