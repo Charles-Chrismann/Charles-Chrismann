@@ -78,17 +78,6 @@
     <tr>
       <td align="center">15344</td>
       <td align="center">
-        <a href="https://github.com/arcaneoracle" target="_blank">
-          <img src="https://avatars.githubusercontent.com/u/367004113?u=284294647369a8b93e26522b789fd27222024133&v=4" alt="arcaneoracle" width="40" height="40"/>
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/arcaneoracle" target="_blank">arcaneoracle</a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">15345</td>
-      <td align="center">
         <a href="https://github.com/genZadelio" target="_blank">
           <img src="https://avatars.githubusercontent.com/u/289382794?u=b23f006ef3416a51a504bc90b6d865652907c10b&v=4" alt="genZadelio" width="40" height="40"/>
         </a>
@@ -98,7 +87,7 @@
       </td>
     </tr>
     <tr>
-      <td align="center">15346</td>
+      <td align="center">15345</td>
       <td align="center">
         <a href="https://github.com/karlmehta" target="_blank">
           <img src="https://avatars.githubusercontent.com/u/5608070?u=508a5c6958b32481d5c1fe021c54dc9900c7122f&v=4" alt="karlmehta" width="40" height="40"/>
@@ -106,6 +95,17 @@
       </td>
       <td>
         <a href="https://github.com/karlmehta" target="_blank">karlmehta</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">15346</td>
+      <td align="center">
+        <a href="https://github.com/Gitfed-Ai" target="_blank">
+          <img src="https://avatars.githubusercontent.com/u/300484887?u=490b0799ddb9f20629366d072beb6053d17d5d71&v=4" alt="Gitfed-Ai" width="40" height="40"/>
+        </a>
+      </td>
+      <td>
+        <a href="https://github.com/Gitfed-Ai" target="_blank">Gitfed-Ai</a>
       </td>
     </tr>
     <tr>
@@ -664,4 +664,4 @@
 <p align="center">
   <a href="https://github.com/Charles-Chrismann">See ya <3</a>
 </p>
-<p align="right">Generated in 0.001s on Sat Jan 2 at 0:43</p>
+<p align="right">Generated in 0s on Sat Jan 2 at 0:43</p>
